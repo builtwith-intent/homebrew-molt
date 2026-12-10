@@ -2,14 +2,14 @@
 # below and the commit it names: edit the template, not this file, which the
 # next render replaces.
 #   template  packaging/homebrew/molt.rb
-#   tag       v1.5.6
-#   commit    526ad72239fa4e17dd8f9128c1f9f3d56dd6399f
+#   tag       v1.5.7
+#   commit    b98d782c94db5475feae03a3123ee273e2b79277
 class Molt < Formula
   desc "My Opinionated Local Terminal: a sleeve's shell, tools and agents from one stack"
   homepage "https://github.com/matthewsinclair/molt"
   url "https://github.com/matthewsinclair/molt.git",
-      tag:      "v1.5.6",
-      revision: "526ad72239fa4e17dd8f9128c1f9f3d56dd6399f"
+      tag:      "v1.5.7",
+      revision: "b98d782c94db5475feae03a3123ee273e2b79277"
   license "MIT"
 
   # The template holds no depends_on bash: render writes the bash build line
